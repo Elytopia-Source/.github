@@ -12,7 +12,7 @@
 
 ## 📂 Repositories
 
-* **[`aurpkg`](https://github.com)** — Arch User Repository (AUR) packaging scripts and `PKGBUILD` files for Elytopia
+* **[`webclient`](https://github.com/Elytopia-Source/webclient)** — Web Client for Elytopia
 
 
 ---
